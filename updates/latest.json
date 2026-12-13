@@ -1,59 +1,49 @@
 {
-  "versionCode": 119,
-  "versionName": "0.1.1",
-  "tag": "v0.1.1",
-  "title": "未读 0.1.1",
-  "summary": "首次启动引导分为欢迎、阅读工作流、联网选择和准备开始四页。",
-  "publishedAt": "2026-12-02",
-  "sizeBytes": 65412119,
-  "sha256": "160A366B2D0F7D6535D7045941F1950E488775E65A5FDD0846B472DB047C4145",
-  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.1.1/composeApp-release.apk",
+  "versionCode": 139,
+  "versionName": "0.2.0",
+  "tag": "v0.2.0",
+  "title": "未读 0.2.0",
+  "summary": "未读账号与云服务上线：邮箱验证码登录、阅读同步、云端 AI 积分与云端日报。",
+  "publishedAt": "2026-12-13",
+  "sizeBytes": 66850008,
+  "sha256": "744BD1883812D6D8F18483C44C79179DC9EA1A0E59DB79FFFE95A5848957C7BC",
+  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.0/composeApp-release.apk",
   "assets": {
-    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.1.1/composeApp-release.apk",
-    "macos": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.1.1/Weidu-1.0.0.dmg",
-    "windows": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.1.1/Weidu-1.0.0.msi",
-    "linux": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.1.1/weidu_1.0.0_amd64.deb"
+    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.0/composeApp-release.apk"
   },
   "assetSha256": {
-    "android": "160A366B2D0F7D6535D7045941F1950E488775E65A5FDD0846B472DB047C4145",
-    "macos": "C809445D74AF0396E6D428F2D480D6EA67EEF5CEB1D598DB97AA8147018B96F2",
-    "windows": "47AC8933078D9E9E4F0A1B1A8BD87FA77381D54474FC9F649F3557D06AA31E71",
-    "linux": "6EBB4555FCA1A52EC334DAA02E3AAB5CE563BE89925E096A3A2C03718D82E541"
+    "android": "744BD1883812D6D8F18483C44C79179DC9EA1A0E59DB79FFFE95A5848957C7BC"
   },
   "assetSizes": {
-    "android": 65412119,
-    "macos": 152466660,
-    "windows": 141651285,
-    "linux": 133332352
+    "android": 66850008
   },
   "sections": [
     {
       "icon": "spark",
       "title": "新增",
       "items": [
-        "首次启动引导分为欢迎、阅读工作流、联网选择和准备开始四页。",
-        "AI 对话支持 Brave 联网搜索和 Android 受限数据处理沙盒。"
+        "未读账号与云服务：邮箱验证码登录，「我的」页新增入口；需先单独同意跨境数据传输协议，才可开启同步、云端 AI 与云端日报。",
+        "阅读同步：订阅、收藏与选区批注按 revision 合并，离线修改保留本地基线，恢复联网后补传。",
+        "未读云端 AI：请求经 Supabase 函数转发至小米 MiMo mimo-v2.6-flash，先预留积分、按输入/输出/缓存 Token 结算，可查看余额与最近用量。",
+        "云端日报：按账号时区与时刻生成，Android 通过极光推送提醒，点击通知直达当日日报。",
+        "用户协议、隐私协议更新到 v2.0，新增跨境数据传输协议（独立入口、单独同意、可撤回）。"
       ]
     },
     {
       "icon": "tune",
       "title": "优化",
       "items": [
-        "「我的」页按内容与数据、设置分组，移除设备列表和配网入口。",
-        "评分与诊断上报默认关闭，补充隐私说明。",
-        "公测发布与正式自动更新分离，Android 发布包必须通过签名校验。"
+        "评分与诊断埋点改由账号令牌写入 Supabase，未登录时保留本地队列，登录后补传。",
+        "开启云端日报后不再重复生成本地日报。"
       ]
     },
     {
       "icon": "fix",
       "title": "修复",
       "items": [
-        "AI 对话底部导航与其他页面使用统一的安全区和高度。",
-        "修复启动失败后「重试」未重新初始化的问题，串行处理 iOS 后台刷新完成与到期回调。",
-        "可优先使用当前模型服务商的 Responses 原生联网搜索，并保留 Brave 搜索备用。",
-        "iOS Live Activity 桥接在部署目标 iOS 16.0 下无法编译的问题（Activity 类型装盒）。"
+        "云端令牌过期前自动刷新，同步账号切换时中断写入，避免数据串号。"
       ]
     }
   ],
-  "notes": "## v0.1.1（2026-12-02）\n\n### 新增\n\n- 首次启动引导分为欢迎、阅读工作流、联网选择和准备开始四页。\n- AI 对话支持 Brave 联网搜索和 Android 受限数据处理沙盒。\n\n### 优化\n\n- 「我的」页按内容与数据、设置分组，移除设备列表和配网入口。\n- 评分与诊断上报默认关闭，补充隐私说明。\n- 公测发布与正式自动更新分离，Android 发布包必须通过签名校验。\n\n### 修复\n\n- AI 对话底部导航与其他页面使用统一的安全区和高度。\n- 修复启动失败后「重试」未重新初始化的问题，串行处理 iOS 后台刷新完成与到期回调。\n- 可优先使用当前模型服务商的 Responses 原生联网搜索，并保留 Brave 搜索备用。\n- iOS Live Activity 桥接在部署目标 iOS 16.0 下无法编译的问题（Activity 类型装盒）。\n"
+  "notes": "## v0.2.0（2026-12-13）\n\n### 新增\n\n- 未读账号与云服务：邮箱验证码登录，「我的」页新增入口；需先单独同意跨境数据传输协议，才可开启同步、云端 AI 与云端日报。\n- 阅读同步：订阅、收藏与选区批注按 revision 合并，离线修改保留本地基线，恢复联网后补传。\n- 未读云端 AI：请求经 Supabase 函数转发至小米 MiMo mimo-v2.6-flash，先预留积分、按输入/输出/缓存 Token 结算，可查看余额与最近用量。\n- 云端日报：按账号时区与时刻生成，Android 通过极光推送提醒，点击通知直达当日日报。\n- 用户协议、隐私协议更新到 v2.0，新增跨境数据传输协议（独立入口、单独同意、可撤回）。\n\n### 优化\n\n- 评分与诊断埋点改由账号令牌写入 Supabase，未登录时保留本地队列，登录后补传。\n- 开启云端日报后不再重复生成本地日报。\n\n### 修复\n\n- 云端令牌过期前自动刷新，同步账号切换时中断写入，避免数据串号。"
 }
