@@ -1,49 +1,15 @@
 {
-  "versionCode": 139,
-  "versionName": "0.2.0",
-  "tag": "v0.2.0",
-  "title": "未读 0.2.0",
-  "summary": "未读账号与云服务上线：邮箱验证码登录、阅读同步、云端 AI 积分与云端日报。",
+  "versionCode": 140,
+  "versionName": "0.2.1",
+  "tag": "v0.2.1",
+  "title": "未读 0.2.1",
+  "summary": "独立账号资料、相册头像上传及注册赠送 5000 积分",
   "publishedAt": "2026-12-13",
-  "sizeBytes": 66850008,
-  "sha256": "744BD1883812D6D8F18483C44C79179DC9EA1A0E59DB79FFFE95A5848957C7BC",
-  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.0/composeApp-release.apk",
+  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.1/composeApp-release.apk",
+  "sizeBytes": 66856960,
+  "sha256": "F8B87BD07E548DE369D567C9B03DBD83DA342B360DD12E2D2F0F582B56BF550B",
   "assets": {
-    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.0/composeApp-release.apk"
+    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.1/composeApp-release.apk"
   },
-  "assetSha256": {
-    "android": "744BD1883812D6D8F18483C44C79179DC9EA1A0E59DB79FFFE95A5848957C7BC"
-  },
-  "assetSizes": {
-    "android": 66850008
-  },
-  "sections": [
-    {
-      "icon": "spark",
-      "title": "新增",
-      "items": [
-        "未读账号与云服务：邮箱验证码登录，「我的」页新增入口；需先单独同意跨境数据传输协议，才可开启同步、云端 AI 与云端日报。",
-        "阅读同步：订阅、收藏与选区批注按 revision 合并，离线修改保留本地基线，恢复联网后补传。",
-        "未读云端 AI：请求经 Supabase 函数转发至小米 MiMo mimo-v2.6-flash，先预留积分、按输入/输出/缓存 Token 结算，可查看余额与最近用量。",
-        "云端日报：按账号时区与时刻生成，Android 通过极光推送提醒，点击通知直达当日日报。",
-        "用户协议、隐私协议更新到 v2.0，新增跨境数据传输协议（独立入口、单独同意、可撤回）。"
-      ]
-    },
-    {
-      "icon": "tune",
-      "title": "优化",
-      "items": [
-        "评分与诊断埋点改由账号令牌写入 Supabase，未登录时保留本地队列，登录后补传。",
-        "开启云端日报后不再重复生成本地日报。"
-      ]
-    },
-    {
-      "icon": "fix",
-      "title": "修复",
-      "items": [
-        "云端令牌过期前自动刷新，同步账号切换时中断写入，避免数据串号。"
-      ]
-    }
-  ],
-  "notes": "## v0.2.0（2026-12-13）\n\n### 新增\n\n- 未读账号与云服务：邮箱验证码登录，「我的」页新增入口；需先单独同意跨境数据传输协议，才可开启同步、云端 AI 与云端日报。\n- 阅读同步：订阅、收藏与选区批注按 revision 合并，离线修改保留本地基线，恢复联网后补传。\n- 未读云端 AI：请求经 Supabase 函数转发至小米 MiMo mimo-v2.6-flash，先预留积分、按输入/输出/缓存 Token 结算，可查看余额与最近用量。\n- 云端日报：按账号时区与时刻生成，Android 通过极光推送提醒，点击通知直达当日日报。\n- 用户协议、隐私协议更新到 v2.0，新增跨境数据传输协议（独立入口、单独同意、可撤回）。\n\n### 优化\n\n- 评分与诊断埋点改由账号令牌写入 Supabase，未登录时保留本地队列，登录后补传。\n- 开启云端日报后不再重复生成本地日报。\n\n### 修复\n\n- 云端令牌过期前自动刷新，同步账号切换时中断写入，避免数据串号。"
+  "notes": "未读 0.2.1 · Android Build 140\n\n\n### 新增\n\n- 独立登录注册与个人资料页面，展示头像、昵称和邮箱。\n- 相册上传头像，私有存储按账号隔离。\n- 注册完成邮箱验证后赠送 5000 AI 积分，防止重复领取。\n\n### 优化\n\n- 补充头像处理说明、隐私协议和跨境传输说明。\n- 登录与云服务入口整合到「我的」账号卡片。\n\n\n"
 }
