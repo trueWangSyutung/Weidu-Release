@@ -1,15 +1,15 @@
 {
-  "versionCode": 140,
-  "versionName": "0.2.1",
-  "tag": "v0.2.1",
-  "title": "未读 0.2.1",
-  "summary": "独立账号资料、相册头像上传及注册赠送 5000 积分",
+  "versionCode": 141,
+  "versionName": "0.2.2",
+  "tag": "v0.2.2",
+  "title": "未读 0.2.2",
+  "summary": "会员积分、Waffo审核自动切换、私有划线评论及极光推送完善",
   "publishedAt": "2026-12-13",
-  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.1/composeApp-release.apk",
-  "sizeBytes": 66856960,
-  "sha256": "F8B87BD07E548DE369D567C9B03DBD83DA342B360DD12E2D2F0F582B56BF550B",
+  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.2/composeApp-release.apk",
+  "sizeBytes": 66890828,
+  "sha256": "B4EB006CE11AAA7107FD95292D1A95EF72393CC0900D8F20AFCB47930B1242E3",
   "assets": {
-    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.1/composeApp-release.apk"
+    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.2/composeApp-release.apk"
   },
-  "notes": "未读 0.2.1 · Android Build 140\n\n\n### 新增\n\n- 独立登录注册与个人资料页面，展示头像、昵称和邮箱。\n- 相册上传头像，私有存储按账号隔离。\n- 注册完成邮箱验证后赠送 5000 AI 积分，防止重复领取。\n\n### 优化\n\n- 补充头像处理说明、隐私协议和跨境传输说明。\n- 登录与云服务入口整合到「我的」账号卡片。\n\n\n"
+  "notes": "未读 0.2.2 · Android Build 141\n\n### 会员与积分\n\n- 日报向所有账号开放；Pro 增加 AI 周报、月报，每月 20000 积分。\n- 免费账号每月 5000 积分，注册赠送计入首月，升级补足当月差额。\n- 新增 Waffo 订阅和积分包：月付 $2.99、年付 $29.90，首次订阅试用 7 天；10000 / 20000 / 50000 积分包分别 $0.99 / $1.99 / $4.99。\n- 自动检查店铺审核状态：当前使用明确标识的测试支付，审核通过后自动切换正式支付；测试订单不产生正式会员或可消费积分。\n- 我的页面展示会员、积分余额、消耗历史和订单记录；完善独立用户资料页面。\n\n### 阅读与同步\n\n- 设置新增专门的同步页面，支持自动同步开关、手动同步和状态查看。\n- 划线与评论合并为一个选区操作，划线后打开原文和评论页面，一条划线可添加多条私有评论。\n- 批注按账号隔离；单条评论可生成包含原文的分享图片，突出个人评价。\n\n### 推送与修复\n\n- 完善极光初始化、权限、专用通知渠道、注册与连接状态、退出和关闭时停止推送。\n- 修复极光 Receiver action 和缺失的 JCommonService，通知显示和跳转校验当前账号。\n- 云端通知增加发送租约、失败重试、CID 去重及失效设备清理。\n- 修复注册昵称超长、首月积分重复领取和退款扣回异常。\n- 更新支付、隐私和跨境数据处理说明。\n"
 }
