@@ -1,15 +1,15 @@
 {
-  "versionCode": 141,
-  "versionName": "0.2.2",
-  "tag": "v0.2.2",
-  "title": "未读 0.2.2",
-  "summary": "会员积分、Waffo审核自动切换、私有划线评论及极光推送完善",
-  "publishedAt": "2026-12-13",
-  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.2/composeApp-release.apk",
-  "sizeBytes": 66890828,
-  "sha256": "B4EB006CE11AAA7107FD95292D1A95EF72393CC0900D8F20AFCB47930B1242E3",
+  "versionCode": 142,
+  "versionName": "0.2.3",
+  "tag": "v0.2.3",
+  "title": "未读 0.2.3",
+  "summary": "会员、积分与我的页面双主题样式优化",
+  "publishedAt": "2026-12-14",
+  "apkUrl": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.3/composeApp-release.apk",
+  "sizeBytes": 66904732,
+  "sha256": "9369286A47086526FBA4AC399446DEEB91A1811550A9D1B560BDE8C13F2A0637",
   "assets": {
-    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.2/composeApp-release.apk"
+    "android": "https://github.com/trueWangSyutung/Weidu-Release/releases/download/v0.2.3/composeApp-release.apk"
   },
-  "notes": "未读 0.2.2 · Android Build 141\n\n### 会员与积分\n\n- 日报向所有账号开放；Pro 增加 AI 周报、月报，每月 20000 积分。\n- 免费账号每月 5000 积分，注册赠送计入首月，升级补足当月差额。\n- 新增 Waffo 订阅和积分包：月付 $2.99、年付 $29.90，首次订阅试用 7 天；10000 / 20000 / 50000 积分包分别 $0.99 / $1.99 / $4.99。\n- 自动检查店铺审核状态：当前使用明确标识的测试支付，审核通过后自动切换正式支付；测试订单不产生正式会员或可消费积分。\n- 我的页面展示会员、积分余额、消耗历史和订单记录；完善独立用户资料页面。\n\n### 阅读与同步\n\n- 设置新增专门的同步页面，支持自动同步开关、手动同步和状态查看。\n- 划线与评论合并为一个选区操作，划线后打开原文和评论页面，一条划线可添加多条私有评论。\n- 批注按账号隔离；单条评论可生成包含原文的分享图片，突出个人评价。\n\n### 推送与修复\n\n- 完善极光初始化、权限、专用通知渠道、注册与连接状态、退出和关闭时停止推送。\n- 修复极光 Receiver action 和缺失的 JCommonService，通知显示和跳转校验当前账号。\n- 云端通知增加发送租约、失败重试、CID 去重及失效设备清理。\n- 修复注册昵称超长、首月积分重复领取和退款扣回异常。\n- 更新支付、隐私和跨境数据处理说明。\n"
+  "notes": "未读 0.2.3 · Android Build 142\n\n### 页面样式\n\n- 按双主题原型调整会员、积分和「我的」页面，统一暖米色与炭灰主题。\n- 深咖色积分卡突出真实余额；优化头像、阅读统计和设置列表的圆角、间距与排版。\n- 月付与年付会员改为双列套餐卡片，积分包改为紧凑列表。\n- 积分规则改为三栏展示，优化订单与用量明细卡片。\n- 保留真实账号、购买、订阅管理及测试支付标识，不使用原型中的示例余额或虚构剩余百分比。\n"
 }
